@@ -1,0 +1,482 @@
+<!DOCTYPE html>
+<html lang="fr" data-theme="nuit">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description"
+    content="Portfolio de développeur full stack — Interfaces modernes, back-ends robustes et applications web sur mesure.">
+  <title>Portfolio — Développeur Full Stack</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@500;700&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+  <!-- Barre de navigation -->
+  <header class="site-header" id="top">
+    <div class="wrap header-inner">
+      <a href="#top" class="brand title">
+        Au<span class="accent">.dev</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Navigation principale">
+        <a href="#moi" class="nav-link">À propos</a>
+        <a href="#projets" class="nav-link">Projets</a>
+        <a href="#stack" class="nav-link">Stack</a>
+        <a href="#parcours" class="nav-link">Parcours</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <!-- Sélecteur de palette -->
+        <div class="theme-switcher" role="group" aria-label="Choisir une palette de couleurs">
+          <button type="button" class="theme-btn active" data-theme-btn="nuit" title="Nuit électrique"
+            aria-label="Thème Nuit électrique">
+            <span class="swatch" style="background: #10111F; border-color: #C8FF4D;"></span>
+          </button>
+          <button type="button" class="theme-btn" data-theme-btn="creme" title="Crème et cobalt"
+            aria-label="Thème Crème et cobalt">
+            <span class="swatch" style="background: #F6F1E7; border-color: #2142D9;"></span>
+          </button>
+          <button type="button" class="theme-btn" data-theme-btn="foret" title="Forêt néon"
+            aria-label="Thème Forêt néon">
+            <span class="swatch" style="background: #0C1F1A; border-color: #4DF0B0;"></span>
+          </button>
+        </div>
+
+        <button type="button" class="menu-toggle" id="menuToggle" aria-controls="mobileMenu" aria-label="Ouvrir le menu"
+          aria-expanded="false">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Menu mobile -->
+    <div class="mobile-menu" id="mobileMenu" hidden>
+      <a href="#moi" class="mobile-link">À propos</a>
+      <a href="#projets" class="mobile-link">Projets</a>
+      <a href="#stack" class="mobile-link">Stack</a>
+      <a href="#parcours" class="mobile-link">Parcours</a>
+      <a href="#contact" class="mobile-link">Contact</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- Section Hero -->
+    <section class="wrap hero" aria-label="Présentation">
+      <div class="hero-content">
+        <div class="status-badge">
+          <span class="status-dot" aria-hidden="true"></span>
+          Disponible pour vos projets
+        </div>
+
+        <h1 class="title hero-title">
+          <span class="line"><span>Développeur</span></span>
+          <span class="line"><span class="accent">full stack.</span></span>
+        </h1>
+
+        <p class="hero-desc">
+          Je crée des expériences web claires et performantes, de l’interface à la base de données.
+        </p>
+
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#projets">Voir mes projets</a>
+          <a class="btn btn-outline" href="#contact">Me contacter</a>
+        </div>
+
+        <div class="hero-stats">
+          <div class="stat-item">
+            <span class="stat-num title">Full Stack</span>
+            <span class="stat-label">React · Node · SQL</span>
+          </div>
+          <div class="stat-divider" aria-hidden="true"></div>
+          <div class="stat-item">
+            <span class="stat-num title">Clean Code</span>
+            <span class="stat-label">Architecture &amp; Tests</span>
+          </div>
+          <div class="stat-divider" aria-hidden="true"></div>
+          <div class="stat-item">
+            <span class="stat-num title">Sur mesure</span>
+            <span class="stat-label">UI/UX &amp; Performance</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Animation orbitale -->
+      <div class="hero-visual" aria-hidden="true">
+        <div class="orbit-container">
+          <div class="ring">
+            <div class="orbit-pos pos-top">
+              <div class="keep badge-lg bg-a">React</div>
+            </div>
+            <div class="orbit-pos pos-right">
+              <div class="keep badge-round bg-c" style="font-size: 24px;">JS</div>
+            </div>
+            <div class="orbit-pos pos-bottom">
+              <div class="keep badge-lg bg-b">Prisma</div>
+            </div>
+            <div class="orbit-pos pos-left">
+              <div class="keep badge-round bg-fg">Node</div>
+            </div>
+          </div>
+
+          <div class="ring2">
+            <div class="orbit-pos pos-top">
+              <div class="keep2 badge-sm bg-c">TS</div>
+            </div>
+            <div class="orbit-pos pos-bottom">
+              <div class="keep2 badge-sm bg-a">Git</div>
+            </div>
+          </div>
+
+          <div class="float center-core">&lt;/&gt;</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Bandeau défilant -->
+    <div class="marquee-wrap" aria-hidden="true">
+      <div class="track title">
+        <span>React ✦ JavaScript ✦ Prisma ✦ Node.js ✦ TypeScript ✦ PostgreSQL ✦ Express ✦ Git ✦</span>
+        <span>React ✦ JavaScript ✦ Prisma ✦ Node.js ✦ TypeScript ✦ PostgreSQL ✦ Express ✦ Git ✦</span>
+      </div>
+    </div>
+
+    <!-- Section À propos -->
+    <section id="moi" class="wrap section reveal">
+      <div class="about-grid">
+        <div class="about-photo-col">
+          <div class="photo-frame">
+            <div class="float photo-orb" aria-hidden="true"></div>
+            <div class="photo-shadow" aria-hidden="true"></div>
+            <div class="photo-slot" data-picture-slot="">
+              <!-- Remplacez par : <img src="votre-photo.jpg" alt="Portrait de [Votre nom]"> -->
+              <div class="photo-placeholder">
+                <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
+                  aria-hidden="true">
+                  <circle cx="12" cy="8" r="4" />
+                  <path d="M4 20c0-4 3.6-7 8-7s8 3 8 7" />
+                </svg>
+                <span>Ma photo</span>
+                <small>Ajoutez votre portrait ici</small>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="about-info-col">
+          <span class="section-tag">À propos</span>
+          <h2 class="title section-title">Qui suis-je ?</h2>
+          <p class="about-text">
+            Je m'appelle <strong>[Audrey Kasala]</strong>, développeur full stack basé à <strong>[Kinshasa]</strong>.
+            Passionné par la création d'applications web rapides et accessibles, j'aime transformer des idées complexes
+            en produits clairs, fiables et agréables à utiliser.
+            Actuellement, je suis étudiant de <strong>[2ème]</strong> année licence en <strong>[Informatique]</strong> à
+            l'Université Catholique du congo.
+          </p>
+
+          <div class="info-cards">
+            <button type="button" class="card info-card copy-btn" data-copy="[audreykasala880@email.com]"
+              title="Cliquer pour copier l'e-mail">
+              <div class="info-label">E-mail <span class="copy-hint">(copier)</span></div>
+              <div class="info-value">[audreykasala880@email.com]</div>
+            </button>
+            <div class="card info-card">
+              <div class="info-label">Téléphone</div>
+              <div class="info-value">[+243 970557643]</div>
+            </div>
+            <div class="card info-card">
+              <div class="info-label">Ville</div>
+              <div class="info-value">[Kinshasa]</div>
+            </div>
+            <div class="card info-card">
+              <div class="info-label">Langues</div>
+              <div class="info-value">[Français · Anglais]</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section Projets -->
+    <section id="projets" class="wrap section reveal">
+      <div class="section-header">
+        <div>
+          <span class="section-tag">Réalisations</span>
+          <h2 class="title section-title">Projets sélectionnés</h2>
+        </div>
+
+        <div class="filter-bar" role="group" aria-label="Filtrer les projets">
+          <button type="button" class="filter-btn active" data-filter="all" aria-pressed="true">Tous</button>
+          <button type="button" class="filter-btn" data-filter="fullstack" aria-pressed="false">Full Stack</button>
+          <button type="button" class="filter-btn" data-filter="frontend" aria-pressed="false">Frontend</button>
+          <button type="button" class="filter-btn" data-filter="backend" aria-pressed="false">Backend</button>
+        </div>
+      </div>
+
+      <div class="projects-grid">
+        <!-- Projet 1 -->
+        <article class="card project-card" data-category="fullstack">
+          <div class="project-thumb thumb-1">
+            <span class="project-badge">Full Stack</span>
+            <div class="thumb-mockup">
+              <div class="mock-bar"><span></span><span></span><span></span></div>
+              <div class="mock-body">
+                <div class="mock-line w-70"></div>
+                <div class="mock-line w-40"></div>
+                <div class="mock-grid">
+                  <div></div>
+                  <div></div>
+                  <div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="project-body">
+            <h3 class="title project-title">Application de gestion SaaS</h3>
+            <p class="project-desc">
+              Plateforme complète avec authentification, tableau de bord temps réel et API REST sécurisée.
+            </p>
+            <div class="tag-list">
+              <span class="pill">React</span>
+              <span class="pill">Node.js</span>
+              <span class="pill">Prisma</span>
+              <span class="pill">PostgreSQL</span>
+            </div>
+            <!-- Ajoutez ici les liens vers le code et la démo du projet. -->
+          </div>
+        </article>
+
+        <!-- Projet 2 -->
+        <article class="card project-card" data-category="frontend">
+          <div class="project-thumb thumb-2">
+            <span class="project-badge">Frontend</span>
+            <div class="thumb-mockup">
+              <div class="mock-bar"><span></span><span></span><span></span></div>
+              <div class="mock-body">
+                <div class="mock-hero-box"></div>
+                <div class="mock-line w-80"></div>
+                <div class="mock-line w-50"></div>
+              </div>
+            </div>
+          </div>
+          <div class="project-body">
+            <h3 class="title project-title">Interface E-commerce moderne</h3>
+            <p class="project-desc">
+              Boutique interactive avec filtrage instantané, panier persistant et animations fluides orientées
+              conversion.
+            </p>
+            <div class="tag-list">
+              <span class="pill">TypeScript</span>
+              <span class="pill">React</span>
+              <span class="pill">CSS Grid</span>
+            </div>
+            <!-- Ajoutez ici les liens vers le code et la démo du projet. -->
+          </div>
+        </article>
+
+        <!-- Projet 3 -->
+        <article class="card project-card" data-category="backend">
+          <div class="project-thumb thumb-3">
+            <span class="project-badge">Backend</span>
+            <div class="thumb-mockup">
+              <div class="mock-bar"><span></span><span></span><span></span></div>
+              <div class="mock-body mono-preview">
+                <span>GET /api/v1/projects 200</span>
+                <span>POST /api/v1/auth 201</span>
+                <span>DB: PostgreSQL OK</span>
+              </div>
+            </div>
+          </div>
+          <div class="project-body">
+            <h3 class="title project-title">API REST &amp; Microservices</h3>
+            <p class="project-desc">
+              Architecture modulaire avec validation de schémas, gestion des rôles JWT et documentation automatisée.
+            </p>
+            <div class="tag-list">
+              <span class="pill">Node.js</span>
+              <span class="pill">Express</span>
+              <span class="pill">PostgreSQL</span>
+            </div>
+            <!-- Ajoutez ici les liens vers le code et la démo du projet. -->
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Section Stack -->
+    <section id="stack" class="wrap section reveal">
+      <span class="section-tag">Compétences</span>
+      <h2 class="title section-title">Ma stack</h2>
+
+      <div class="stack-grid">
+        <div class="card stack-card">
+          <div class="stack-head">
+            <h3 class="title">Frontend</h3>
+            <span class="stack-count">03</span>
+          </div>
+          <div class="tag-list">
+            <span class="pill">React</span>
+            <span class="pill">JavaScript</span>
+            <span class="pill">TypeScript</span>
+          </div>
+        </div>
+
+        <div class="card stack-card">
+          <div class="stack-head">
+            <h3 class="title">Backend</h3>
+            <span class="stack-count">02</span>
+          </div>
+          <div class="tag-list">
+            <span class="pill">Node.js</span>
+            <span class="pill">Express</span>
+          </div>
+        </div>
+
+        <div class="card stack-card">
+          <div class="stack-head">
+            <h3 class="title">Données</h3>
+            <span class="stack-count">02</span>
+          </div>
+          <div class="tag-list">
+            <span class="pill">Prisma</span>
+            <span class="pill">PostgreSQL</span>
+          </div>
+        </div>
+
+        <div class="card stack-card">
+          <div class="stack-head">
+            <h3 class="title">Outils</h3>
+            <span class="stack-count">02</span>
+          </div>
+          <div class="tag-list">
+            <span class="pill">Git</span>
+            <span class="pill">GitHub</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section Parcours -->
+    <section id="parcours" class="wrap section reveal">
+      <span class="section-tag">Expérience &amp; Formation</span>
+      <h2 class="title section-title">Mon parcours</h2>
+
+      <div class="timeline">
+        <div class="card timeline-item">
+          <div class="timeline-date">2025 — Présent</div>
+          <div class="timeline-content">
+            <h3 class="title">Développeur Full Stack Freelance</h3>
+            <p class="timeline-place">[Votre ville / À distance]</p>
+            <p>Conception d'applications web complètes, de la maquette UI jusqu'au déploiement en production.</p>
+          </div>
+        </div>
+
+        <div class="card timeline-item">
+          <div class="timeline-date">2023 — 2025</div>
+          <div class="timeline-content">
+            <h3 class="title">Formation / Diplôme Développement Web</h3>
+            <p class="timeline-place">[Nom de votre école ou organisme]</p>
+            <p>Spécialisation JavaScript, React, Node.js, bases de données relationnelles et bonnes pratiques Git.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section Le code en mouvement -->
+    <section aria-label="Animation" class="wrap section reveal">
+      <div class="section-header">
+        <div>
+          <span class="section-tag">Approche</span>
+          <h2 class="title section-title">Le code en mouvement</h2>
+        </div>
+        <button type="button" class="btn btn-outline btn-sm" id="replayCode">↻ Rejouer</button>
+      </div>
+
+      <div class="motion-grid">
+        <div class="code-window" id="codeWindow">
+          <div class="window-dots" aria-hidden="true">
+            <span style="background: var(--b)"></span>
+            <span style="background: var(--a)"></span>
+            <span style="background: var(--c)"></span>
+          </div>
+          <div class="code-body">
+            <div class="type" style="color: var(--c)">const moi = {</div>
+            <div class="type delay-1 indent">role: <span class="str">"full stack"</span>,</div>
+            <div class="type delay-2 indent">passion: <span class="str">"créer"</span>,</div>
+            <div class="type delay-3 indent" style="color: var(--a)">toujoursApprendre: true</div>
+            <div class="type delay-4" style="color: var(--c)">};<span class="caret"></span></div>
+          </div>
+        </div>
+
+        <div class="art-box" aria-hidden="true">
+          <div class="pulse pulse-1"></div>
+          <div class="pulse pulse-2"></div>
+          <div class="ring art-square"></div>
+          <div class="ring2 art-inner"></div>
+          <div class="float art-dot-1"></div>
+          <div class="float art-dot-2"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer / Contact -->
+  <footer id="contact" class="contact-footer">
+    <div class="wrap contact-wrap">
+      <div class="contact-top">
+        <span class="footer-tag">Contact</span>
+        <h2 class="title footer-title">Construisons quelque chose.</h2>
+        <p class="footer-subtitle">Un projet, une opportunité ou simplement envie d'échanger ? Envoyez-moi un message.
+        </p>
+      </div>
+
+      <!-- Renseignez data-recipient avec votre adresse e-mail. -->
+      <form class="contact-form" id="contactForm" data-recipient="">
+        <div class="form-row">
+          <div class="form-group">
+            <label for="name">Nom</label>
+            <input type="text" id="name" name="name" placeholder="Votre nom" required>
+          </div>
+          <div class="form-group">
+            <label for="email">E-mail</label>
+            <input type="email" id="email" name="email" placeholder="nom@exemple.com" required>
+          </div>
+        </div>
+        <div class="form-group">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="4" placeholder="Parlez-moi de votre projet..."
+            required></textarea>
+        </div>
+        <div class="form-actions">
+          <button type="submit" class="btn btn-footer">Envoyer le message</button>
+          <span class="form-feedback" id="formFeedback" role="status" aria-live="polite"></span>
+        </div>
+      </form>
+
+      <div class="social-row">
+        <!-- Ajoutez vos liens personnels GitHub, LinkedIn ou autres ici. -->
+        <a href="#moi" class="social-pill">À propos</a>
+        <a href="#projets" class="social-pill">Mes projets</a>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© <span id="year"></span> [VOTRE NOM] — Portfolio Full Stack</span>
+        <a href="#top" class="back-top">Haut de page ↑</a>
+      </div>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
